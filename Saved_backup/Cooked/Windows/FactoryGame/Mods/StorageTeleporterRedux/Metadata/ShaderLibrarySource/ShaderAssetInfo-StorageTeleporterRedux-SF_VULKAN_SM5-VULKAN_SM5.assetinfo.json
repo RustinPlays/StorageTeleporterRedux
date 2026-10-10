@@ -1,0 +1,123 @@
+{
+	"AssetInfoVersion": 2,
+	"ShaderCodeToAssets": [
+		{
+			"ShaderMapHash": "7FE1FE1B67F4669BD85EE8F79852D066881C9AD0",
+			"Assets": [
+				"/StorageTeleporterRedux/Materials/GOLD"
+			]
+		},
+		{
+			"ShaderMapHash": "FBCE0B21C3E1B0906CBC6D29B77ECB0F09FFD210",
+			"Assets": [
+				"/StorageTeleporterRedux/Buildables/Hub/v5/perspex"
+			]
+		},
+		{
+			"ShaderMapHash": "F3B5992C1A2B85AE68DD8087E3A76BE45426731F",
+			"Assets": [
+				"/StorageTeleporterRedux/Buildables/Hub/v5/Decal_Normal_001"
+			]
+		},
+		{
+			"ShaderMapHash": "092EC543E6210F3B51814F92327B9ABE2A1E1287",
+			"Assets": [
+				"/StorageTeleporterRedux/Buildables/Hub/v5/checker_plate"
+			]
+		},
+		{
+			"ShaderMapHash": "45B6E5545CC4CCD136C8719DF01246C3B19E4BCF",
+			"Assets": [
+				"/StorageTeleporterRedux/Materials/Mat_InputPortal"
+			]
+		},
+		{
+			"ShaderMapHash": "1C5BEA5B0F8750F8DA7FCFE55F0C7BDCF3FCFBDA",
+			"Assets": [
+				"/StorageTeleporterRedux/Buildables/Hub/v5/BLUE_PAINT",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/Decal_Normal",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/green",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/LaptopCase",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/RED_PAINT",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/touchpad",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/WallCupboardHandles",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/wallCupboardPaint",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/WHITE_PAINT",
+				"/StorageTeleporterRedux/Materials/Mat_ItemTeleporter"
+			]
+		},
+		{
+			"ShaderMapHash": "56400B675A0140B0F3C311AAE2C10F3E2D64C8F3",
+			"Assets": [
+				"/StorageTeleporterRedux/Materials/Mat_PowerOff"
+			]
+		},
+		{
+			"ShaderMapHash": "B80AFE7CED945FAED485FD0AFA58BB2AA0F2A638",
+			"Assets": [
+				"/StorageTeleporterRedux/Materials/NewMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "0E21DBA8E04DA55ACE6D35CDEDB6B1C457151599",
+			"Assets": [
+				"/StorageTeleporterRedux/Buildables/Hub/v5/decal_mat",
+				"/StorageTeleporterRedux/Buildables/ItemTeleporter/v7/decal_mat"
+			]
+		},
+		{
+			"ShaderMapHash": "246DA4D52056F217DB0D0C78139735C87F38D4CF",
+			"Assets": [
+				"/StorageTeleporterRedux/Buildables/Hub/v5/helmet_mat",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/panels",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/plastic",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/plasticsides",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/Rubber_mat"
+			]
+		},
+		{
+			"ShaderMapHash": "D50C75D6815D7773697545DE6EA585E1DCE3E3FF",
+			"Assets": [
+				"/StorageTeleporterRedux/Materials/NewMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "0A6CBCDD181565EB57D785C9F0D057613E533E9E",
+			"Assets": [
+				"/StorageTeleporterRedux/Materials/Mat_OutputPortal"
+			]
+		},
+		{
+			"ShaderMapHash": "F4D347DE9CC027ACAFE1620CE8286C7C4C11876B",
+			"Assets": [
+				"/StorageTeleporterRedux/Buildables/Hub/v5/rubbermat"
+			]
+		},
+		{
+			"ShaderMapHash": "C4E267E82F8640935619A14CED64BB48873A135B",
+			"Assets": [
+				"/StorageTeleporterRedux/Buildables/Hub/v5/DecalColor_Masked_001",
+				"/StorageTeleporterRedux/Buildables/ItemTeleporter/v7/DECALS"
+			]
+		},
+		{
+			"ShaderMapHash": "293CA1F1BCDB67E276AB486F7EFFDAB4BCCF2C4E",
+			"Assets": [
+				"/StorageTeleporterRedux/Materials/BLACK_UNLIT"
+			]
+		},
+		{
+			"ShaderMapHash": "FBEE07FA5E6D98A992D42E2DF9217E429C8661F4",
+			"Assets": [
+				"/StorageTeleporterRedux/Buildables/Hub/v5/Monitor_Hub",
+				"/StorageTeleporterRedux/Buildables/Hub/v5/screen"
+			]
+		},
+		{
+			"ShaderMapHash": "1DF923FB426EDE74458AE5D77A740239682F7FF2",
+			"Assets": [
+				"/StorageTeleporterRedux/Materials/NewMaterial"
+			]
+		}
+	]
+}
