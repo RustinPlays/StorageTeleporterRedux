@@ -1,27 +1,27 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.0.0",
-	"SemVersion": "1.0.0",
-	"GameVersion": ">=502094",
-	"FriendlyName": "Storage Teleporter Redux",
+	"VersionName": "1.1.2",
+	"SemVersion": "1.1.2",
+	"GameVersion": ">=520140",
+	"FriendlyName": "Storage Teleporter Redux V2",
 	"Description": "Lets you teleport items between storage endpoints.",
 	"Category": "Modding",
-	"CreatedBy": "Blockout22 (original), KSwapBytes (Redux)",
-	"CreatedByURL": "https://github.com/blockout22",
-	"DocsURL": "https://github.com/KSwapBytes/StorageTeleporterRedux",
+	"CreatedBy": "Blockout22 (original), KSwapBytes (Redux), RustinPlays (V2)",
+	"CreatedByURL": "https://github.com/RustinPlays",
+	"DocsURL": "https://github.com/RustinPlays/StorageTeleporterReduxV2",
 	"MarketplaceURL": "",
-	"SupportURL": "https://github.com/KSwapBytes/StorageTeleporterRedux/issues",
+	"SupportURL": "https://github.com/RustinPlays/StorageTeleporterReduxV2/issues",
 	"CanContainContent": true,
 	"IsBetaVersion": false,
 	"IsExperimentalVersion": false,
 	"Installed": false,
 	"Modules": [
-    {
-        "Name": "StorageTeleporterRedux",
-        "Type": "Runtime",
-        "LoadingPhase": "Default"
-    }
+		{
+			"Name": "StorageTeleporterRedux",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
 	],
 	"LocalizationTargets": [
 		{
@@ -34,7 +34,7 @@
 		{
 			"Name": "SML",
 			"Enabled": true,
-			"SemVersion": "^3.12.0"
+			"SemVersion": "^3.12.1"
 		}
 	]
 }
